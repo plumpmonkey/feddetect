@@ -1,0 +1,59 @@
+{
+  "schema": 2,
+  "subset_percent": 25,
+  "num_classes": 8,
+  "clients": 10,
+  "initial_classes": [
+    0,
+    1,
+    7
+  ],
+  "window_size": 18000,
+  "observation_intervals": 26,
+  "initial_training_rounds": 3,
+  "label_release_lag": 1,
+  "final_round": 57,
+  "budget_per_client": 100,
+  "run_cap": 18850,
+  "post_discovery_budget_per_client": 36000,
+  "post_discovery_drain_rounds": 10,
+  "name": "stratified10-five-spoofing-half",
+  "ownership": {
+    "family": "STRATIFIED"
+  },
+  "history": {
+    "source": "tape"
+  },
+  "arrivals": [
+    {
+      "class": 2,
+      "onset": 5,
+      "per_client_per_window": 1026,
+      "presentation": "per_holder"
+    },
+    {
+      "class": 4,
+      "onset": 9,
+      "per_client_per_window": 99,
+      "presentation": "per_holder"
+    },
+    {
+      "class": 3,
+      "onset": 13,
+      "per_client_per_window": 137,
+      "presentation": "per_holder"
+    },
+    {
+      "class": 5,
+      "onset": 17,
+      "per_client_per_window": 9,
+      "presentation": "per_holder"
+    },
+    {
+      "class": 6,
+      "onset": 21,
+      "per_client_per_window": 5,
+      "presentation": "per_holder"
+    }
+  ]
+}

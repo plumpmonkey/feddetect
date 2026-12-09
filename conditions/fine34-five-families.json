@@ -1,0 +1,145 @@
+{
+  "schema": 2,
+  "name": "fine34-five-families",
+  "subset_percent": 25,
+  "num_classes": 34,
+  "clients": 10,
+  "ownership": {
+    "family": "STRATIFIED"
+  },
+  "initial_classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "history": {
+    "source": "tape"
+  },
+  "window_size": 18000,
+  "observation_intervals": 26,
+  "arrivals": [
+    {
+      "class": 17,
+      "onset": 5,
+      "per_client_per_window": 386,
+      "presentation": "per_holder"
+    },
+    {
+      "class": 18,
+      "onset": 5,
+      "per_client_per_window": 293,
+      "presentation": "per_holder"
+    },
+    {
+      "class": 19,
+      "onset": 5,
+      "per_client_per_window": 347,
+      "presentation": "per_holder"
+    },
+    {
+      "class": 25,
+      "onset": 9,
+      "per_client_per_window": 73,
+      "presentation": "per_holder"
+    },
+    {
+      "class": 26,
+      "onset": 9,
+      "per_client_per_window": 125,
+      "presentation": "per_holder"
+    },
+    {
+      "class": 20,
+      "onset": 13,
+      "per_client_per_window": 1,
+      "presentation": "per_holder"
+    },
+    {
+      "class": 21,
+      "onset": 13,
+      "per_client_per_window": 38,
+      "presentation": "per_holder"
+    },
+    {
+      "class": 22,
+      "onset": 13,
+      "per_client_per_window": 32,
+      "presentation": "per_holder"
+    },
+    {
+      "class": 23,
+      "onset": 13,
+      "per_client_per_window": 14,
+      "presentation": "per_holder"
+    },
+    {
+      "class": 24,
+      "onset": 13,
+      "per_client_per_window": 52,
+      "presentation": "per_holder"
+    },
+    {
+      "class": 27,
+      "onset": 17,
+      "per_client_per_window": 2,
+      "presentation": "per_holder"
+    },
+    {
+      "class": 28,
+      "onset": 17,
+      "per_client_per_window": 1,
+      "presentation": "per_holder"
+    },
+    {
+      "class": 29,
+      "onset": 17,
+      "per_client_per_window": 1,
+      "presentation": "per_holder"
+    },
+    {
+      "class": 30,
+      "onset": 17,
+      "per_client_per_window": 1,
+      "presentation": "per_holder"
+    },
+    {
+      "class": 31,
+      "onset": 17,
+      "per_client_per_window": 2,
+      "presentation": "per_holder"
+    },
+    {
+      "class": 32,
+      "onset": 17,
+      "per_client_per_window": 2,
+      "presentation": "per_holder"
+    },
+    {
+      "class": 33,
+      "onset": 21,
+      "per_client_per_window": 5,
+      "presentation": "per_holder"
+    }
+  ],
+  "initial_training_rounds": 3,
+  "label_release_lag": 1,
+  "final_round": 57,
+  "budget_per_client": 100,
+  "run_cap": 18850,
+  "post_discovery_budget_per_client": 36000,
+  "post_discovery_drain_rounds": 10
+}

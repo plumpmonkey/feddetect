@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code or the results archive, please cite the paper below, which is not yet published."
+title: "FedDetect"
+type: software
+repository-code: "https://github.com/plumpmonkey/feddetect"
+license: MIT
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25017463"
+    description: "The results archive"
+authors:
+  - family-names: White
+    given-names: Jonathan
+    affiliation: "University of the West of England, Bristol"
+  - family-names: Legg
+    given-names: Phil
+    affiliation: "University of the West of England, Bristol"
+  - family-names: Smith
+    given-names: Jim
+    affiliation: "University of the West of England, Bristol"
+preferred-citation:
+  type: unpublished
+  title: "FedDetect: Empirical Limits of Discovering and Learning Emerging Attacks with Few Labels in Federated Intrusion Detection"
+  authors:
+    - family-names: White
+      given-names: Jonathan
+    - family-names: Legg
+      given-names: Phil
+    - family-names: Smith
+      given-names: Jim
+  year: 2026
+  notes: "Manuscript in preparation, to be submitted in January 2027."

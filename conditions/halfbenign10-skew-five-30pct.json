@@ -1,0 +1,74 @@
+{
+  "schema": 2,
+  "subset_percent": 30,
+  "num_classes": 8,
+  "clients": 10,
+  "initial_classes": [
+    0,
+    1,
+    7
+  ],
+  "window_size": 18000,
+  "observation_intervals": 26,
+  "initial_training_rounds": 3,
+  "label_release_lag": 1,
+  "final_round": 57,
+  "budget_per_client": 100,
+  "run_cap": 18850,
+  "post_discovery_budget_per_client": 36000,
+  "post_discovery_drain_rounds": 10,
+  "name": "halfbenign10-skew-five-30pct",
+  "history": {
+    "source": "draw",
+    "fraction": 0.35,
+    "roles": [
+      0.6,
+      0.2,
+      0.2
+    ]
+  },
+  "ownership": {
+    "family": "HALF_BENIGN",
+    "heavy": 0.9,
+    "skewed": {
+      "0": "even",
+      "2": "odd",
+      "3": "odd",
+      "4": "odd",
+      "5": "odd",
+      "6": "odd"
+    }
+  },
+  "arrivals": [
+    {
+      "class": 2,
+      "onset": 5,
+      "federation_per_window": 10260,
+      "presentation": "federation_total"
+    },
+    {
+      "class": 4,
+      "onset": 9,
+      "federation_per_window": 1980,
+      "presentation": "federation_total"
+    },
+    {
+      "class": 3,
+      "onset": 13,
+      "federation_per_window": 1370,
+      "presentation": "federation_total"
+    },
+    {
+      "class": 5,
+      "onset": 17,
+      "federation_per_window": 90,
+      "presentation": "federation_total"
+    },
+    {
+      "class": 6,
+      "onset": 21,
+      "federation_per_window": 50,
+      "presentation": "federation_total"
+    }
+  ]
+}

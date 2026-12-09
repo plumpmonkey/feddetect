@@ -1,0 +1,138 @@
+num_classes: 8
+partition_mode: STRATIFIED
+simulation_mode: Adaptive_FedAvg
+train_size_pct: 10
+num_rounds: 23
+num_clients: 10
+num_features: 46
+data_path: data/CICIoT2023
+validation_ratio: 0.1
+random_seed: 42
+test_loader_batch_size: 128
+batch_size: 20
+fraction_fit: 1
+fraction_evaluate: 1
+min_fit_clients: 10
+min_evaluate_clients: 10
+preprocessing:
+  pickle_suffix: _trainscaled
+  scaler_fit: initial
+training:
+  unlabelled_policy: exclude
+rejection:
+  enabled: false
+  threshold: 0.9
+annotation:
+  enabled: true
+  trigger: alarm
+  budget_per_client: 100
+  total_budget: 1000
+  audit_draw: 20
+  learning_draw: 20
+  val_draw: 10
+  region_draw: 20
+  investigation_cap: 60
+  min_local_val: 10
+  exception_rounds: 2
+  arm: local
+  moment_batch: 30
+  benign_class: 0
+  validation_trigger: routine
+  evidence_mode: 'on'
+  region_cal_target: 50
+  validation_share: 0.2
+  calibration_share: 0.2
+  min_region_audit: 15
+  stream_fraction: 0.3
+  stream:
+    window_size: 2000
+    monitoring_rounds: 20
+    initial_training_rounds: 3
+    arrivals:
+      5:
+        2: 0.057
+      14:
+        4: 0.011
+    mixture: {}
+  learning_rounds: 4
+  min_consistent: 30
+  confirmation_window_rounds: 2
+  fpr: 0.01
+  shrink: 0.05
+  pool_factor: 3
+  alarm_k: 3.82
+  alarm_k_local: 5.03
+  null_windows: 30
+  mixture_alpha: 50.0
+  min_region: 25
+  min_version_samples: 30
+  update_check_interval: 2
+  class_cov_lambda: 0.5
+  new_class_repeat: 1
+config_fit:
+  lr: 0.001
+  momentum: 0.9
+  local_epochs: 1
+  adaptive_fedavg:
+    initial_selected_classes:
+    - 0
+    - 1
+    - 7
+    all_classes:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    injection_rounds:
+    - 8
+    - 17
+    injection_specific_classes:
+    - - 0
+      - 1
+      - 7
+      - 2
+    - - 0
+      - 1
+      - 7
+      - 2
+      - 4
+    num_injections: 2
+anomaly_detection:
+  baseline_rounds: 3
+  confidence_threshold: 0.15
+  accuracy_threshold: 0.1
+  entropy_threshold: 1.5
+  anomaly_threshold: 0.2
+  unknown_confidence_weight: 0.0
+threat_confirmation:
+  enabled: true
+  confirmation_delay_rounds: 2
+  auto_confirm: true
+  min_confidence_for_confirmation: 0.5
+  max_pending_threats: 10
+grace_period_bypass_volume_threshold: 0.15
+grace_period_bypass_confidence_threshold: 0.75
+model_expansion:
+  enabled: true
+  strategy: glorot_uniform
+  weight_init_sigma: 0.001
+  validation_tolerance: 0.05
+continual_learning:
+  enabled: false
+  strategy: elastic_weight_consolidation
+  memory_size: 1000
+  ewc_lambda: 0.4
+  learning_rate_adaptation: 0.5
+  adaptation_rounds: 3
+  auto_adapt: true
+system_monitoring:
+  enable_resource_logging: false
+  monitor_interval: 15.0
+  enable_continuous_monitoring: false
+hydra:
+  runtime:
+    output_dir: outputs/fixture

@@ -1,0 +1,13 @@
+# Data, runs and outputs are built locally and never committed.
+data/
+runs/
+results/
+output/
+*.pkl
+*.npy
+*.npz
+
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/

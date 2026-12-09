@@ -1,0 +1,84 @@
+{
+  "schema": 3,
+  "name": "halfbenign10-paired-benign-2000",
+  "subset_percent": null,
+  "num_classes": 8,
+  "clients": 10,
+  "ownership": {
+    "family": "PAIRED_BENIGN",
+    "condition": "halfbenign"
+  },
+  "sampling": {
+    "reserve_fraction": 0.1,
+    "benign_fraction": 1.0,
+    "attack_fraction": 0.3,
+    "class_space": "coarse",
+    "generator": "PCG64",
+    "allocation": "paired-benign-v1"
+  },
+  "initial_classes": [
+    0,
+    1,
+    7
+  ],
+  "history": {
+    "source": "global_draw",
+    "fraction": 0.2,
+    "roles": [
+      0.6,
+      0.2,
+      0.2
+    ]
+  },
+  "window_size": 2000,
+  "observation_intervals": 26,
+  "initial_training_rounds": 3,
+  "final_round": 57,
+  "label_release_lag": 1,
+  "arrivals": [
+    {
+      "class": 2,
+      "onset": 5,
+      "federation_per_window": 1140,
+      "presentation": "federation_total"
+    },
+    {
+      "class": 4,
+      "onset": 9,
+      "federation_per_window": 220,
+      "presentation": "federation_total"
+    },
+    {
+      "class": 3,
+      "onset": 13,
+      "federation_per_window": 152,
+      "presentation": "federation_total"
+    },
+    {
+      "class": 5,
+      "onset": 17,
+      "federation_per_window": 10,
+      "presentation": "federation_total"
+    },
+    {
+      "class": 6,
+      "onset": 21,
+      "federation_per_window": 6,
+      "presentation": "federation_total"
+    }
+  ],
+  "budget_per_client": 11,
+  "ordinary_draws": {
+    "audit_draw": 2,
+    "learning_draw": 2,
+    "val_draw": 1,
+    "region_draw": 2,
+    "investigation_cap": 7
+  },
+  "session_ceiling": 89,
+  "run_cap": 2094,
+  "post_discovery_budget_per_client": 0,
+  "post_discovery_drain_rounds": 10,
+  "adaptive_allocation": false,
+  "replay": false
+}
